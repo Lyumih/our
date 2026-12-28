@@ -1,6 +1,6 @@
 {
   "name": "our_app",
-  "version": "0.0.20261227141620",
+  "version": "0.0.20261228173222",
   "exports": {
     "node": {
       "import": "./node.mjs",
